@@ -1,6 +1,11 @@
 .env
+.env.*
 .venv/
+.idea/
 __pycache__/
-best_instructions.txt
-history.csv
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Keep the per-question predictions local.
 results.csv

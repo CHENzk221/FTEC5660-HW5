@@ -1,0 +1,217 @@
+L,W,before_correct,before_score,best_version,calls,candidate,candidate_correct,candidate_score,check_correct,check_score,controls,cumulative_calls,from_version,initial_calls,initial_correct,initial_score,initial_seconds,kept,learn_correct,learn_score,missing,mistakes,net,reason,round,seconds,stop,instructions
+27,44,56,56.0,1,181,"Identify the requested line item and read its value under each named year heading. Let \(S\) be the earlier-year value and \(E\) the later-year value, preserving signs; table units cancel in ratios.
+
+If the question says “growth in X from \(y_0\) to \(y_1\),” calculate an annualized compound growth rate over \(n=y_1-y_0\) year intervals:
+
+\[
+G=100\left[\left(\frac{E}{S}\right)^{1/n}-1\right].
+\]
+
+Use \(n\) as the difference between year labels, not the number of displayed columns or periods. Do not report the cumulative change \((E-S)/S\).
+
+If the question says “change in X from \(y_0\) to \(y_1\),” calculate the relative percentage change between the endpoints:
+
+\[
+P=100\frac{E-S}{S}.
+\]
+
+Report this signed percentage, not the amount \(E-S\), even when \(S\) is small or the percentage is large. Base the change on the earlier value. For a one-period interval this formula also gives ordinary year-over-year percentage change.
+
+Do not annualize wording such as “change”; reserve compounding for “growth.” Do not substitute dollar or unit changes for requested growth or percentage change. Percentages are percentage-point values, not proportions: multiply the ratio by 100. Preserve the computed sign and full precision until the required answer formatting step.",73,73.0,73,73.0,0,281,0,100,56,56.0,11.97204,True,46,57.5,0,13,17,improved,1,47.679826,,"Identify the requested line item and read its value under each named year heading. Let \(S\) be the earlier-year value and \(E\) the later-year value, preserving signs; table units cancel in ratios.
+
+If the question says “growth in X from \(y_0\) to \(y_1\),” calculate an annualized compound growth rate over \(n=y_1-y_0\) year intervals:
+
+\[
+G=100\left[\left(\frac{E}{S}\right)^{1/n}-1\right].
+\]
+
+Use \(n\) as the difference between year labels, not the number of displayed columns or periods. Do not report the cumulative change \((E-S)/S\).
+
+If the question says “change in X from \(y_0\) to \(y_1\),” calculate the relative percentage change between the endpoints:
+
+\[
+P=100\frac{E-S}{S}.
+\]
+
+Report this signed percentage, not the amount \(E-S\), even when \(S\) is small or the percentage is large. Base the change on the earlier value. For a one-period interval this formula also gives ordinary year-over-year percentage change.
+
+Do not annualize wording such as “change”; reserve compounding for “growth.” Do not substitute dollar or unit changes for requested growth or percentage change. Percentages are percentage-point values, not proportions: multiply the ratio by 100. Preserve the computed sign and full precision until the required answer formatting step."
+2,27,73,73.0,2,181,"Identify the requested line item and the corresponding comparison line or total under each named year heading. Read the displayed numerical values, preserving signs; keep the table’s stated units and do not rescale. Let the earlier and later values be \(A_0,A_1\) for the requested item and \(B_0,B_1\) for its comparison.
+
+If the question asks how “X as a share of Y changed from \(y_0\) to \(y_1\),” compute each year’s share as a percentage:
+
+\[
+Q_i=100\frac{A_i}{B_i}\quad(i=0,1).
+\]
+
+Return the percentage-point difference
+
+\[
+Q_1-Q_0.
+\]
+
+Do not divide this difference by \(Q_0\); it is not a relative percentage change. Preserve its sign. Use the corresponding denominator in each year.
+
+If the question says “growth in X from \(y_0\) to \(y_1\),” let \(n=y_1-y_0\) be the difference between year labels, not a count of displayed columns. Calculate the annualized compound growth rate:
+
+\[
+G=100\left[\left(\frac{A_1}{A_0}\right)^{1/n}-1\right].
+\]
+
+Do not report cumulative change when growth is requested.
+
+If the question says “change in X from \(y_0\) to \(y_1\),” calculate the signed relative percentage change:
+
+\[
+P=100\frac{A_1-A_0}{A_0}.
+\]
+
+This signed percentage rule does not override the share question rule above.
+
+If the question asks “by how much did X increase/decrease from \(y_0\) to \(y_1\),” report an amount, not a percentage. Return \(A_1-A_0\) for an increase and \(A_0-A_1\) for a decrease, using the table’s displayed units. Include the requested direction and preserve sign if the data move oppositely.
+
+Multiply ratios by 100 to express percentages. Preserve computed signs and full precision through calculation.",98,98.0,98,98.0,2,462,1,100,56,56.0,11.97204,True,59,73.75,0,16,25,improved,2,57.613146,,"Identify the requested line item and the corresponding comparison line or total under each named year heading. Read the displayed numerical values, preserving signs; keep the table’s stated units and do not rescale. Let the earlier and later values be \(A_0,A_1\) for the requested item and \(B_0,B_1\) for its comparison.
+
+If the question asks how “X as a share of Y changed from \(y_0\) to \(y_1\),” compute each year’s share as a percentage:
+
+\[
+Q_i=100\frac{A_i}{B_i}\quad(i=0,1).
+\]
+
+Return the percentage-point difference
+
+\[
+Q_1-Q_0.
+\]
+
+Do not divide this difference by \(Q_0\); it is not a relative percentage change. Preserve its sign. Use the corresponding denominator in each year.
+
+If the question says “growth in X from \(y_0\) to \(y_1\),” let \(n=y_1-y_0\) be the difference between year labels, not a count of displayed columns. Calculate the annualized compound growth rate:
+
+\[
+G=100\left[\left(\frac{A_1}{A_0}\right)^{1/n}-1\right].
+\]
+
+Do not report cumulative change when growth is requested.
+
+If the question says “change in X from \(y_0\) to \(y_1\),” calculate the signed relative percentage change:
+
+\[
+P=100\frac{A_1-A_0}{A_0}.
+\]
+
+This signed percentage rule does not override the share question rule above.
+
+If the question asks “by how much did X increase/decrease from \(y_0\) to \(y_1\),” report an amount, not a percentage. Return \(A_1-A_0\) for an increase and \(A_0-A_1\) for a decrease, using the table’s displayed units. Include the requested direction and preserve sign if the data move oppositely.
+
+Multiply ratios by 100 to express percentages. Preserve computed signs and full precision through calculation."
+1,2,98,98.0,3,181,"Identify the requested line item and its comparison line or total under each named year heading. Read displayed values with their signs; keep the table’s stated units and do not rescale. Let earlier and later values be \(A_0,A_1\) for the requested item and \(B_0,B_1\) for its comparison.
+
+If the question asks for the “ratio of X to Y” in a year, let \(A\) be X and \(B\) be Y and return
+
+\[
+R=\frac{A}{B}.
+\]
+
+This is a unitless ratio: do not multiply by 100. Use the stated year’s corresponding values.
+
+If the question asks how “X as a share of Y changed from \(y_0\) to \(y_1\),” calculate each share as a percentage:
+
+\[
+Q_i=100\frac{A_i}{B_i}\quad(i=0,1),
+\]
+
+and return \(Q_1-Q_0\) in percentage points. Do not divide this difference by \(Q_0\). Use the corresponding denominator in each year.
+
+If the question says “growth in X from \(y_0\) to \(y_1\),” let \(n=y_1-y_0\), the difference between year labels rather than a count of displayed columns, and calculate
+
+\[
+G=100\left[\left(\frac{A_1}{A_0}\right)^{1/n}-1\right].
+\]
+
+Report annualized compound growth, not cumulative change.
+
+If the question says “change in X from \(y_0\) to \(y_1\),” calculate the signed relative percentage change:
+
+\[
+P=100\frac{A_1-A_0}{A_0}.
+\]
+
+This does not override the share or ratio rules.
+
+If the question asks “by how much did X increase/decrease from \(y_0\) to \(y_1\),” report an amount in the table’s displayed units: \(A_1-A_0\) for an increase and \(A_0-A_1\) for a decrease. Preserve the requested direction and the sign if the data move oppositely.
+
+Multiply by 100 only when the question explicitly requests a percentage or share, not merely a ratio. Preserve computed signs and carry full precision through calculation.",99,99.0,99,99.0,2,643,2,100,56,56.0,11.97204,True,74,92.5,1,5,1,improved,3,40.586983,,"Identify the requested line item and its comparison line or total under each named year heading. Read displayed values with their signs; keep the table’s stated units and do not rescale. Let earlier and later values be \(A_0,A_1\) for the requested item and \(B_0,B_1\) for its comparison.
+
+If the question asks for the “ratio of X to Y” in a year, let \(A\) be X and \(B\) be Y and return
+
+\[
+R=\frac{A}{B}.
+\]
+
+This is a unitless ratio: do not multiply by 100. Use the stated year’s corresponding values.
+
+If the question asks how “X as a share of Y changed from \(y_0\) to \(y_1\),” calculate each share as a percentage:
+
+\[
+Q_i=100\frac{A_i}{B_i}\quad(i=0,1),
+\]
+
+and return \(Q_1-Q_0\) in percentage points. Do not divide this difference by \(Q_0\). Use the corresponding denominator in each year.
+
+If the question says “growth in X from \(y_0\) to \(y_1\),” let \(n=y_1-y_0\), the difference between year labels rather than a count of displayed columns, and calculate
+
+\[
+G=100\left[\left(\frac{A_1}{A_0}\right)^{1/n}-1\right].
+\]
+
+Report annualized compound growth, not cumulative change.
+
+If the question says “change in X from \(y_0\) to \(y_1\),” calculate the signed relative percentage change:
+
+\[
+P=100\frac{A_1-A_0}{A_0}.
+\]
+
+This does not override the share or ratio rules.
+
+If the question asks “by how much did X increase/decrease from \(y_0\) to \(y_1\),” report an amount in the table’s displayed units: \(A_1-A_0\) for an increase and \(A_0-A_1\) for a decrease. Preserve the requested direction and the sign if the data move oppositely.
+
+Multiply by 100 only when the question explicitly requests a percentage or share, not merely a ratio. Preserve computed signs and carry full precision through calculation."
+,,99,99.0,3,80,,,,99,99.0,0,723,3,100,56,56.0,11.97204,False,80,100.0,0,0,,no_valid_mistakes,4,13.230795,no_valid_mistakes,"Identify the requested line item and its comparison line or total under each named year heading. Read displayed values with their signs; keep the table’s stated units and do not rescale. Let earlier and later values be \(A_0,A_1\) for the requested item and \(B_0,B_1\) for its comparison.
+
+If the question asks for the “ratio of X to Y” in a year, let \(A\) be X and \(B\) be Y and return
+
+\[
+R=\frac{A}{B}.
+\]
+
+This is a unitless ratio: do not multiply by 100. Use the stated year’s corresponding values.
+
+If the question asks how “X as a share of Y changed from \(y_0\) to \(y_1\),” calculate each share as a percentage:
+
+\[
+Q_i=100\frac{A_i}{B_i}\quad(i=0,1),
+\]
+
+and return \(Q_1-Q_0\) in percentage points. Do not divide this difference by \(Q_0\). Use the corresponding denominator in each year.
+
+If the question says “growth in X from \(y_0\) to \(y_1\),” let \(n=y_1-y_0\), the difference between year labels rather than a count of displayed columns, and calculate
+
+\[
+G=100\left[\left(\frac{A_1}{A_0}\right)^{1/n}-1\right].
+\]
+
+Report annualized compound growth, not cumulative change.
+
+If the question says “change in X from \(y_0\) to \(y_1\),” calculate the signed relative percentage change:
+
+\[
+P=100\frac{A_1-A_0}{A_0}.
+\]
+
+This does not override the share or ratio rules.
+
+If the question asks “by how much did X increase/decrease from \(y_0\) to \(y_1\),” report an amount in the table’s displayed units: \(A_1-A_0\) for an increase and \(A_0-A_1\) for a decrease. Preserve the requested direction and the sign if the data move oppositely.
+
+Multiply by 100 only when the question explicitly requests a percentage or share, not merely a ratio. Preserve computed signs and carry full precision through calculation."
